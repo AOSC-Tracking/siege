@@ -317,7 +317,7 @@ concurrent = 25
 # NOTE: The command line -f FILE / --file=FILE takes precedence over 
 # this directive
 #
-# file =
+file = /etc/urls.txt
 
 #
 # Default URL, this is a single URL that you want to test. This is 
